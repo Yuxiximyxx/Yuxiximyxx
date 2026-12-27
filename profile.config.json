@@ -1,0 +1,89 @@
+{
+  "username": "Yuxiximyxx",
+  "display_name": "慕小乐",
+  "handle": "@Yuxiximyxx",
+  "sheet_no": "CUT 001",
+  "scene_no": "SCENE 01",
+  "tagline_en": "ANDROID DEVELOPER / MIUIX & LSPOSED",
+  "tagline_zh": "Android 开发者 · 折腾 MIUIX 液态玻璃界面与 LSPosed 模块",
+  "onomatopoeia": "シュッ!",
+  "stamp": {
+    "line1": "ANDROID",
+    "line2": "BUILDER",
+    "badge": "KEYFRAME ★"
+  },
+  "about": {
+    "role": "Android Developer",
+    "location": "UTC+8",
+    "building": "MIUIX 液态玻璃界面 & LSPosed 模块",
+    "focus": "Kotlin · Java · Jetpack Compose · Miuix-KMP · Flutter",
+    "workflow": "LSPosed · GitHub Actions · 善用 AI 工具辅助开发"
+  },
+  "tech_stack": [
+    { "name": "Kotlin", "logo": "kotlin" },
+    { "name": "Java", "logo": "openjdk" },
+    { "name": "Jetpack Compose", "logo": "jetpackcompose" },
+    { "name": "Miuix-KMP", "logo": "kotlin" },
+    { "name": "LSPosed", "logo": "android" },
+    { "name": "Flutter", "logo": "flutter" },
+    { "name": "GitHub Actions", "logo": "githubactions" },
+    { "name": "AI Assisted", "logo": "sparkles" }
+  ],
+  "featured_works": [
+    {
+      "chapter": "CUT.01",
+      "name": "MagicCube（魔方）",
+      "subtitle": "荣耀手机功能合集 · 17 个 LSPosed 模块合一",
+      "desc": "锁屏岛、光栅壁纸、90:10 分屏等 17 项系统增强特性一站整合",
+      "tag": "Kotlin / LSPosed",
+      "highlights": ["17 MODULES", "锁屏岛", "光栅壁纸", "90:10 分屏", "HONOR"],
+      "url": "https://github.com/Yuxiximyxx/MagicCube"
+    }
+  ],
+  "stats_fallback": {
+    "public_repos": "LIVE",
+    "followers": "LIVE",
+    "stars": "LIVE",
+    "commits_year": "LIVE",
+    "languages": [
+      { "name": "Kotlin", "pct": 54 },
+      { "name": "Java", "pct": 22 },
+      { "name": "Dart", "pct": 14 },
+      { "name": "YAML / CI", "pct": 10 }
+    ]
+  },
+  "status": {
+    "mood": "IN-BETWEENING",
+    "now_playing": "MIUIX Liquid Glass & LSPosed",
+    "progress": 86,
+    "track_label": "CUT 01 · ANDROID"
+  },
+  "quote_featured": {
+    "zh": "这是最好的时代，也是最坏的时代。",
+    "en": "It was the best of times, it was the worst of times.",
+    "author": "Charles Dickens · 《双城记》"
+  },
+  "easter_egg": {
+    "label": "KEYFRAME 01",
+    "hint": "探索仓库与更多原画级模块实验",
+    "url": "https://github.com/Yuxiximyxx?tab=repositories"
+  },
+  "socials": [
+    {
+      "label": "EMAIL · yuxxmyxx@gmail.com",
+      "url": "mailto:yuxxmyxx@gmail.com",
+      "logo": "gmail"
+    },
+    {
+      "label": "AI ASSISTANT · ilkeyou@muse.ai",
+      "url": "mailto:ilkeyou@muse.ai",
+      "logo": "maildotru"
+    }
+  ],
+  "contact_note": "直接交流可发 yuxxmyxx@gmail.com；发给 ilkeyou@muse.ai 的邮件会由 AI 助手汇总转达。",
+  "theme": {
+    "accent": "#3B82F6",
+    "accent_deep": "#2563EB",
+    "accent_glow": "#93C5FD"
+  }
+}

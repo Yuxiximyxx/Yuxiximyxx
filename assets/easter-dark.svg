@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-label="Genga Easter Egg Triptych">
+  <!-- Panel A: Epigraph Quote -->
+  <rect x="10" y="10" width="284" height="148" fill="#131824" stroke="#F4F7FB" stroke-width="2" />
+  <rect x="10" y="10" width="284" height="24" fill="#0F131C" />
+  <line x1="10" y1="34" x2="294" y2="34" stroke="#F4F7FB" stroke-width="1.5" />
+  <text x="24" y="26" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.4">EPIGRAPH · 扉页语录</text>
+  <text x="24" y="60" fill="#3B82F6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="22" font-weight="900">“</text>
+  <text x="24" y="82" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700">这是最好的时代，也是最坏的时代。</text>
+  <text x="24" y="104" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.8" font-style="italic">It was the best of times,</text>
+  <text x="24" y="119" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.8" font-style="italic">it was the worst of times.</text>
+  <text x="24" y="142" fill="#8B95A8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10">— Charles Dickens · 《双城记》</text>
+
+  <!-- Panel B: Frame Progress -->
+  <rect x="308" y="10" width="284" height="148" fill="#131824" stroke="#F4F7FB" stroke-width="2" />
+  <rect x="308" y="10" width="284" height="24" fill="#F4F7FB" />
+  <text x="322" y="26" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.4">FRAME PROGRESS · 当前绘制</text>
+  <text x="322" y="60" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" letter-spacing="1">CUT 01 · ANDROID · IN-BETWEENING</text>
+  <text x="322" y="84" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700">MIUIX Liquid Glass &amp; LSPosed</text>
+  <text x="322" y="114" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700">KEYFRAME SYNC</text>
+  <text x="520" y="114" text-anchor="end" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700">86%</text>
+  <rect x="322" y="124" width="196" height="12" fill="#232B3A" stroke="#F4F7FB" stroke-width="1.2" />
+  <rect x="322" y="124" width="169" height="12" fill="#3B82F6" />
+  <!-- Small 4-point star emblem -->
+  <g transform="translate(556,128)">
+    <polygon points="0,-13 3,-3 13,0 3,3 0,13 -3,3 -13,0 -3,-3" fill="#3B82F6" />
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF" />
+  </g>
+
+  <!-- Panel C: Keyframe Archive -->
+  <rect x="606" y="10" width="284" height="148" fill="#0F131C" stroke="#F4F7FB" stroke-width="2" />
+  <rect x="606" y="10" width="284" height="24" fill="#3B82F6" />
+  <text x="620" y="26" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.4">KEYFRAME 01 · 隐藏原画库</text>
+  <text x="748" y="84" text-anchor="middle" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="30" font-weight="900" letter-spacing="3">24 FPS</text>
+  <text x="748" y="108" text-anchor="middle" fill="#8B95A8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12">探索仓库与更多原画级模块实验</text>
+  <rect x="678" y="120" width="140" height="22" fill="#F4F7FB" />
+  <text x="748" y="135" text-anchor="middle" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.2">OPEN ARCHIVE →</text>
+</svg>

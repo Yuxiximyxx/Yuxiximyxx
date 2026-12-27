@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="274" viewBox="0 0 900 274" role="img" aria-label="慕小乐 — ANDROID DEVELOPER / MIUIX &amp; LSPOSED">
+  <defs>
+    <pattern id="genga-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#3B82F6" stroke-width="0.5" opacity="0.14" />
+    </pattern>
+    <pattern id="sketch-hatch-light" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#CBD5E1" stroke-width="1.5" />
+    </pattern>
+    <filter id="cobalt-glow-light" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="flame-grad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Genga Sheet Base -->
+  <rect width="900" height="274" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
+  <rect x="0" y="30" width="900" height="244" fill="url(#genga-grid-light)" />
+  
+  <!-- Genga top tap-bar registration holes -->
+  <rect x="0" y="0" width="900" height="30" fill="#F8FAFC" />
+  <line x1="0" y1="30" x2="900" y2="30" stroke="#0B0D12" stroke-width="1.5" />
+  <rect x="296" y="10" width="44" height="10" rx="5" fill="#E2E8F0" stroke="#0B0D12" stroke-width="1.3" />
+  <circle cx="450" cy="15" r="5.5" fill="#E2E8F0" stroke="#0B0D12" stroke-width="1.3" />
+  <rect x="560" y="10" width="44" height="10" rx="5" fill="#E2E8F0" stroke="#0B0D12" stroke-width="1.3" />
+  <line x1="450" y1="4" x2="450" y2="26" stroke="#3B82F6" stroke-width="0.8" opacity="0.55" />
+  <line x1="436" y1="15" x2="464" y2="15" stroke="#3B82F6" stroke-width="0.8" opacity="0.55" />
+
+  <!-- Top tap-bar labels -->
+  <text x="20" y="19" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.5" font-weight="700" letter-spacing="1.6">GENGA LAYOUT // SCENE 01 · CUT 001</text>
+  <text x="880" y="19" text-anchor="end" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">KEYFRAME A · 2026-12-27</text>
+
+  <!-- Inner composition frame (action safe + title safe lines) -->
+  <rect x="20" y="44" width="860" height="212" fill="#FFFFFF" fill-opacity="0.92" stroke="#0B0D12" stroke-width="2.2" />
+  <rect x="26" y="50" width="848" height="200" fill="none" stroke="#3B82F6" stroke-width="0.9" stroke-dasharray="6 4" opacity="0.45" />
+
+  <!-- Right speed-line / keyframe visual panel -->
+  <rect x="614" y="44" width="266" height="212" fill="#F8FAFC" />
+  <rect x="614" y="44" width="266" height="212" fill="url(#sketch-hatch-light)" opacity="0.45" />
+  <line x1="614" y1="44" x2="614" y2="256" stroke="#0B0D12" stroke-width="2.2" />
+
+  <!-- Left vertical cobalt ink bar -->
+  <rect x="20" y="44" width="8" height="212" fill="#2563EB" />
+
+  <!-- Top metadata bar inside frame -->
+  <line x1="28" y1="70" x2="614" y2="70" stroke="#0B0D12" stroke-width="1.2" />
+  <text x="44" y="61" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">KEY ANIMATION // PROFILE SHEET</text>
+  <text x="598" y="61" text-anchor="end" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" letter-spacing="1.4">@Yuxiximyxx</text>
+
+  <!-- Main typography -->
+  <text x="44" y="138" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="54" font-weight="900" letter-spacing="6">慕小乐</text>
+  <!-- Cobalt flame streak underline -->
+  <rect x="44" y="152" width="124" height="4.5" fill="url(#flame-grad-light)" />
+  <text x="174" y="158" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">ANDROID DEVELOPER / MIUIX &amp; LSPOSED</text>
+  <text x="44" y="194" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="500">Android 开发者 · 折腾 MIUIX 液态玻璃界面与 LSPosed 模块</text>
+
+  <!-- Sharp tag chips -->
+  <rect x="44" y="212" width="92" height="22" fill="#0B0D12" />
+  <text x="90" y="227" text-anchor="middle" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.2">ANDROID</text>
+  <rect x="146" y="212" width="108" height="22" fill="none" stroke="#0B0D12" stroke-width="1.5" />
+  <text x="200" y="227" text-anchor="middle" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.2">MIUIX · KMP</text>
+  <rect x="264" y="212" width="96" height="22" fill="none" stroke="#2563EB" stroke-width="1.5" />
+  <text x="312" y="227" text-anchor="middle" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.2">LSPOSED</text>
+
+  <!-- Right Panel: Sharp Ink Speedlines + Cobalt Flame Crest (echoing avatar eye & forehead mark) -->
+  <g transform="translate(748,150)">
+    <!-- Sketch construction circle & diagonals -->
+    <circle r="74" fill="#FFFFFF" stroke="#0B0D12" stroke-width="1.8" />
+    <circle r="60" fill="none" stroke="#3B82F6" stroke-width="1" stroke-dasharray="4 4" opacity="0.6" />
+    <line x1="-96" y1="0" x2="96" y2="0" stroke="#0B0D12" stroke-width="1" opacity="0.35" />
+    <line x1="0" y1="-88" x2="0" y2="88" stroke="#0B0D12" stroke-width="1" opacity="0.35" />
+    <line x1="-68" y1="-42" x2="68" y2="42" stroke="#0B0D12" stroke-width="1.4" />
+    <line x1="-62" y1="48" x2="62" y2="-48" stroke="#0B0D12" stroke-width="1" opacity="0.5" />
+
+    <!-- Sharp black ink diamond + inner flame crest -->
+    <polygon points="0,-54 14,-14 54,0 14,14 0,54 -14,14 -54,0 -14,-14" fill="#0B0D12" />
+    <!-- Glowing cobalt flame trail -->
+    <path d="M-46,0 Q-16,-14 0,-28 Q10,-6 44,0 Q10,6 0,28 Q-16,14 -46,0 Z" fill="#2563EB" filter="url(#cobalt-glow-light)" opacity="0.88" />
+    <path d="M0,-24 C8,-12 12,-4 0,18 C-12,-4 -8,-12 0,-24 Z" fill="#93C5FD" />
+    <circle cx="0" cy="0" r="4.5" fill="#FFFFFF" />
+  </g>
+
+  <!-- Sharp manga onomatopoeia stamp -->
+  <g transform="translate(626,56) rotate(-6)">
+    <rect x="0" y="0" width="84" height="26" fill="#2563EB" stroke="#0B0D12" stroke-width="1.8" />
+    <text x="42" y="18" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="900" letter-spacing="1">シュッ!</text>
+  </g>
+
+  <!-- Corner registration crop marks -->
+  <path d="M852 242 H868 V226" fill="none" stroke="#0B0D12" stroke-width="2" />
+  <circle cx="862" cy="58" r="3.5" fill="#2563EB" />
+</svg>

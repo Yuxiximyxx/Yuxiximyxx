@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Character Spec Sheet">
+  <defs>
+    <pattern id="about-grid-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#3B82F6" stroke-width="0.5" opacity="0.16" />
+    </pattern>
+  </defs>
+
+  <!-- Panel 1: Character Spec -->
+  <rect x="10" y="10" width="608" height="200" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
+  <rect x="10" y="10" width="608" height="32" fill="#0B0D12" />
+  <rect x="10" y="10" width="10" height="32" fill="#2563EB" />
+  <text x="32" y="31" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="2">SHEET 01 // CHARACTER SPEC · 角色设定</text>
+  <text x="602" y="31" text-anchor="end" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10.5" font-weight="700">REF. 001</text>
+  <text x="38" y="74" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="800" letter-spacing="1.5">ROLE</text><text x="112" y="74" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">Android Developer</text><line x1="38" y1="86" x2="594" y2="86" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" /><text x="38" y="104" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="800" letter-spacing="1.5">TIME</text><text x="112" y="104" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">UTC+8</text><line x1="38" y1="116" x2="594" y2="116" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" /><text x="38" y="134" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="800" letter-spacing="1.5">NOW</text><text x="112" y="134" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">MIUIX 液态玻璃界面 &amp; LSPosed 模块</text><line x1="38" y1="146" x2="594" y2="146" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" /><text x="38" y="164" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="800" letter-spacing="1.5">STACK</text><text x="112" y="164" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">Kotlin · Java · Jetpack Compose · Miuix-KMP ·…</text><line x1="38" y1="176" x2="594" y2="176" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3" /><text x="38" y="194" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="800" letter-spacing="1.5">FLOW</text><text x="112" y="194" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="500">LSPosed · GitHub Actions · 善用 AI 工具辅助开发</text>
+
+  <!-- Panel 2: Keyframe Stamp -->
+  <rect x="634" y="10" width="256" height="200" fill="#F8FAFC" stroke="#0B0D12" stroke-width="2" />
+  <rect x="634" y="10" width="256" height="200" fill="url(#about-grid-light)" />
+  <rect x="656" y="30" width="212" height="160" fill="#FFFFFF" stroke="#0B0D12" stroke-width="1.6" />
+  <!-- Registration crosshair -->
+  <line x1="664" y1="38" x2="676" y2="38" stroke="#2563EB" stroke-width="1.2" />
+  <line x1="670" y1="32" x2="670" y2="44" stroke="#2563EB" stroke-width="1.2" />
+  <text x="762" y="64" text-anchor="middle" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.5" letter-spacing="2">GENGA CLASSIFICATION</text>
+  <line x1="680" y1="74" x2="844" y2="74" stroke="#0B0D12" stroke-width="1.2" />
+  <text x="762" y="114" text-anchor="middle" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="26" font-weight="900" letter-spacing="2">ANDROID</text>
+  <text x="762" y="140" text-anchor="middle" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="19" font-weight="800" letter-spacing="2">BUILDER</text>
+  <rect x="702" y="154" width="120" height="22" fill="#2563EB" />
+  <text x="762" y="169" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.4">KEYFRAME ★</text>
+</svg>

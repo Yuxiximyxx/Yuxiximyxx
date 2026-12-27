@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="206" viewBox="0 0 900 206" role="img" aria-label="GitHub Stats">
+  <rect x="10" y="10" width="880" height="186" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
+  <rect x="10" y="10" width="880" height="32" fill="#0B0D12" />
+  <rect x="10" y="10" width="10" height="32" fill="#2563EB" />
+  <text x="32" y="31" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="2">SHEET 03 // TELEMETRY · 原画数据</text>
+  <text x="872" y="31" text-anchor="end" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.4">SYNC ON ACTIONS</text>
+
+  
+    <text x="34" y="88" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">STARS</text>
+    <text x="34" y="128" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="24" font-weight="900">LIVE</text>
+    <rect x="34" y="140" width="52" height="3" fill="#2563EB" />
+    <text x="150" y="88" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">COMMITS</text>
+    <text x="150" y="128" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="24" font-weight="900">LIVE</text>
+    <rect x="150" y="140" width="52" height="3" fill="#2563EB" />
+    <text x="266" y="88" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">REPOS</text>
+    <text x="266" y="128" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="24" font-weight="900">LIVE</text>
+    <rect x="266" y="140" width="52" height="3" fill="#2563EB" />
+    <text x="382" y="88" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">FOLLOWERS</text>
+    <text x="382" y="128" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="24" font-weight="900">LIVE</text>
+    <rect x="382" y="140" width="52" height="3" fill="#2563EB" />
+
+  <line x1="504" y1="54" x2="504" y2="180" stroke="#0B0D12" stroke-width="1.3" stroke-dasharray="4 4" />
+
+  <text x="528" y="76" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">TOP LANGUAGES // 语言占比</text>
+  <rect x="528" y="90" width="336" height="16" fill="#E2E8F0" stroke="#0B0D12" stroke-width="1.2" />
+  <rect x="528" y="90" width="181" height="16" fill="#2563EB" /><rect x="709" y="90" width="74" height="16" fill="#0B0D12" /><rect x="783" y="90" width="47" height="16" fill="#475569" /><rect x="830" y="90" width="34" height="16" fill="#94A3B8" />
+  <rect x="528" y="90" width="336" height="16" fill="none" stroke="#0B0D12" stroke-width="1.2" />
+  <rect x="528" y="123" width="10" height="10" fill="#2563EB" stroke="#0B0D12" stroke-width="0.6" /><text x="544" y="132" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Kotlin <tspan fill="#525B6C">54%</tspan></text><rect x="700" y="123" width="10" height="10" fill="#0B0D12" stroke="#0B0D12" stroke-width="0.6" /><text x="716" y="132" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Java <tspan fill="#525B6C">22%</tspan></text><rect x="528" y="147" width="10" height="10" fill="#475569" stroke="#0B0D12" stroke-width="0.6" /><text x="544" y="156" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Dart <tspan fill="#525B6C">14%</tspan></text><rect x="700" y="147" width="10" height="10" fill="#94A3B8" stroke="#0B0D12" stroke-width="0.6" /><text x="716" y="156" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">YAML / CI <tspan fill="#525B6C">10%</tspan></text>
+</svg>

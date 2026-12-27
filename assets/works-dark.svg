@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-label="Featured Work — MagicCube（魔方）">
+  <defs>
+    <pattern id="work-grid-dark" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#3B82F6" stroke-width="0.5" opacity="0.2" />
+    </pattern>
+  </defs>
+
+  <rect x="14" y="14" width="876" height="158" fill="#3B82F6" opacity="0.16" />
+  <rect x="10" y="10" width="876" height="158" fill="#131824" stroke="#F4F7FB" stroke-width="2" />
+
+  <!-- Left keyframe spine -->
+  <rect x="10" y="10" width="114" height="158" fill="#0F131C" />
+  <rect x="10" y="10" width="114" height="158" fill="url(#work-grid-dark)" />
+  <line x1="124" y1="10" x2="124" y2="168" stroke="#F4F7FB" stroke-width="2" />
+  <rect x="10" y="10" width="114" height="32" fill="#3B82F6" />
+  <text x="67" y="31" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="12" font-weight="900" letter-spacing="1.6">CUT.01</text>
+
+  <!-- Sharp wireframe cube emblem with cobalt core -->
+  <g transform="translate(67,104)" fill="none" stroke="#F4F7FB" stroke-width="2">
+    <polygon points="0,-26 24,-13 24,13 0,26 -24,13 -24,-13" fill="#131824" />
+    <line x1="0" y1="0" x2="0" y2="26" />
+    <line x1="0" y1="0" x2="24" y2="-13" />
+    <line x1="0" y1="0" x2="-24" y2="-13" />
+    <circle cx="0" cy="0" r="5" fill="#3B82F6" stroke="none" />
+    <circle cx="0" cy="0" r="2" fill="#FFFFFF" stroke="none" />
+  </g>
+
+  <!-- Right content -->
+  <text x="148" y="42" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10.5" font-weight="700" letter-spacing="1.8">KEYFRAME WORK // KOTLIN / LSPOSED</text>
+  <text x="862" y="42" text-anchor="end" fill="#3B82F6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="800" letter-spacing="1">FLAGSHIP ↗</text>
+
+  <text x="148" y="76" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="900">MagicCube（魔方）</text>
+  <text x="148" y="100" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">荣耀手机功能合集 · 17 个 LSPosed 模块合一</text>
+  <text x="148" y="119" fill="#8B95A8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5">锁屏岛、光栅壁纸、90:10 分屏等 17 项系统增强特性一站整合</text>
+
+  <rect x="148" y="128" width="100" height="22" fill="none" stroke="#F4F7FB" stroke-width="1.3" /><text x="198" y="143" text-anchor="middle" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700">17 MODULES</text><rect x="258" y="128" width="59" height="22" fill="none" stroke="#F4F7FB" stroke-width="1.3" /><text x="287" y="143" text-anchor="middle" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700">锁屏岛</text><rect x="327" y="128" width="72" height="22" fill="none" stroke="#F4F7FB" stroke-width="1.3" /><text x="363" y="143" text-anchor="middle" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700">光栅壁纸</text><rect x="409" y="128" width="94" height="22" fill="none" stroke="#F4F7FB" stroke-width="1.3" /><text x="456" y="143" text-anchor="middle" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700">90:10 分屏</text><rect x="513" y="128" width="60" height="22" fill="none" stroke="#F4F7FB" stroke-width="1.3" /><text x="543" y="143" text-anchor="middle" fill="#F4F7FB" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="700">HONOR</text>
+</svg>
