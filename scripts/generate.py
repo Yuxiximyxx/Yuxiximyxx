@@ -254,6 +254,42 @@ def build_about_svg(cfg: dict, mode: str) -> str:
 '''
 
 
+def build_contact_card_svg(
+    cfg: dict,
+    mode: str,
+    header_label: str,
+    tag_right: str,
+    email: str,
+    subtitle: str,
+    cta_label: str,
+    accent_bar: bool = False,
+) -> str:
+    p = palette(mode, cfg["theme"])
+    top_fill = p["accent"] if accent_bar else p["ink"]
+    top_text = p["accent_text"] if accent_bar else p["bar_text"]
+    tag_color = p["accent_text"] if accent_bar else p["accent_glow"]
+    if not accent_bar and mode == "dark":
+        # Dark mode ink bar is bright white (#F4F7FB), so use deep cobalt for high contrast
+        tag_color = p["accent_deep"]
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="444" height="136" viewBox="0 0 444 136" role="img" aria-label="{esc(header_label)} — {esc(email)}">
+  <rect x="6" y="8" width="432" height="122" fill="{p['accent']}" opacity="0.16" />
+  <rect x="2" y="4" width="432" height="122" fill="{p['card']}" stroke="{p['line']}" stroke-width="2" />
+  <rect x="2" y="4" width="432" height="28" fill="{top_fill}" />
+  <rect x="2" y="4" width="10" height="28" fill="{p['accent']}" />
+  <text x="22" y="22" fill="{top_text}" font-family="{FONT_MONO}" font-size="10.5" font-weight="800" letter-spacing="1.5">{esc(header_label)}</text>
+  <text x="420" y="22" text-anchor="end" fill="{tag_color}" font-family="{FONT_MONO}" font-size="10" font-weight="800" letter-spacing="1.2">{esc(tag_right)}</text>
+
+  <text x="22" y="66" fill="{p['ink']}" font-family="{FONT_MONO}" font-size="19.5" font-weight="900" letter-spacing="0.4">{esc(email)}</text>
+  <rect x="22" y="74" width="76" height="3" fill="{p['accent']}" />
+  <text x="22" y="98" fill="{p['muted']}" font-family="{FONT_SANS}" font-size="12.5" font-weight="500">{esc(subtitle)}</text>
+
+  <rect x="318" y="88" width="102" height="24" fill="{p['accent']}" />
+  <text x="369" y="104" text-anchor="middle" fill="{p['accent_text']}" font-family="{FONT_MONO}" font-size="10" font-weight="800" letter-spacing="1.1">{esc(cta_label)}</text>
+</svg>
+'''
+
+
 def build_works_svg(cfg: dict, mode: str) -> str:
     p = palette(mode, cfg["theme"])
     works = cfg["featured_works"][:4]
@@ -445,7 +481,7 @@ def build_easter_svg(cfg: dict, mode: str, today: str) -> str:
   <!-- Panel B: Frame Progress -->
   <rect x="308" y="10" width="284" height="148" fill="{p['card']}" stroke="{p['line']}" stroke-width="2" />
   <rect x="308" y="10" width="284" height="24" fill="{p['ink']}" />
-  <text x="322" y="26" fill="{p['accent_glow']}" font-family="{FONT_MONO}" font-size="10" font-weight="700" letter-spacing="1.4">FRAME PROGRESS · 当前绘制</text>
+  <text x="322" y="26" fill="{p['bar_text']}" font-family="{FONT_MONO}" font-size="10" font-weight="800" letter-spacing="1.4">FRAME PROGRESS · 当前绘制</text>
   <text x="322" y="60" fill="{p['muted']}" font-family="{FONT_MONO}" font-size="10" letter-spacing="1">{esc(st['track_label'])} · {esc(st['mood'])}</text>
   <text x="322" y="84" fill="{p['ink']}" font-family="{FONT_SANS}" font-size="13.5" font-weight="700">{esc(truncate(st['now_playing'], 28))}</text>
   <text x="322" y="114" fill="{p['muted']}" font-family="{FONT_MONO}" font-size="10" font-weight="700">KEYFRAME SYNC</text>
@@ -464,8 +500,8 @@ def build_easter_svg(cfg: dict, mode: str, today: str) -> str:
   <text x="620" y="26" fill="{p['accent_text']}" font-family="{FONT_MONO}" font-size="10" font-weight="800" letter-spacing="1.4">{esc(egg['label'])} · 隐藏原画库</text>
   <text x="748" y="84" text-anchor="middle" fill="{p['ink']}" font-family="{FONT_MONO}" font-size="30" font-weight="900" letter-spacing="3">24 FPS</text>
   <text x="748" y="108" text-anchor="middle" fill="{p['muted']}" font-family="{FONT_SANS}" font-size="12">{esc(truncate(egg['hint'], 28))}</text>
-  <rect x="678" y="120" width="140" height="22" fill="{p['ink']}" />
-  <text x="748" y="135" text-anchor="middle" fill="{p['accent_glow']}" font-family="{FONT_MONO}" font-size="10" font-weight="700" letter-spacing="1.2">OPEN ARCHIVE →</text>
+  <rect x="678" y="120" width="140" height="22" fill="{p['accent']}" />
+  <text x="748" y="135" text-anchor="middle" fill="{p['accent_text']}" font-family="{FONT_MONO}" font-size="10" font-weight="800" letter-spacing="1.2">OPEN ARCHIVE →</text>
 </svg>
 '''
 
@@ -577,50 +613,65 @@ def shield_badge(label: str, logo: str = "") -> str:
 
 def build_readme(cfg: dict, has_live_snake: bool) -> str:
     username = cfg["username"]
+    raw_base = f"https://raw.githubusercontent.com/{username}/{username}/main/assets"
     tech_badges = "\n  ".join(
         f'<img src="{shield_badge(item["name"], item.get("logo", ""))}" alt="{esc(item["name"])}" />'
         for item in cfg["tech_stack"]
     )
-    social_badges = "\n  ".join(
-        f'<a href="{esc(item["url"])}"><img src="{shield_badge(item["label"], item.get("logo", ""))}" alt="{esc(item["label"])}" /></a>'
-        for item in cfg["socials"]
-    )
-    snake_light = "./assets/snake-light.svg" if has_live_snake else "./assets/snake-placeholder-light.svg"
-    snake_dark = "./assets/snake-dark.svg" if has_live_snake else "./assets/snake-placeholder-dark.svg"
+    snake_light = f"{raw_base}/snake-light.svg" if has_live_snake else f"{raw_base}/snake-placeholder-light.svg"
+    snake_dark = f"{raw_base}/snake-dark.svg" if has_live_snake else f"{raw_base}/snake-placeholder-dark.svg"
 
     works = cfg["featured_works"][:4]
     work_links = " · ".join(f'[{w["chapter"]} {w["name"]}]({w["url"]})' for w in works)
     works_block = (
         f'<a href="{esc(works[0]["url"])}">\n'
         f'  <picture>\n'
-        f'    <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg" />\n'
-        f'    <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg" />\n'
-        f'    <img alt="Selected works index" src="./assets/works-light.svg" width="100%" />\n'
+        f'    <source media="(prefers-color-scheme: dark)" srcset="{raw_base}/works-dark.svg" />\n'
+        f'    <source media="(prefers-color-scheme: light)" srcset="{raw_base}/works-light.svg" />\n'
+        f'    <img alt="Selected works index" src="{raw_base}/works-light.svg" width="100%" />\n'
         f'  </picture>\n'
         f'</a>'
         if len(works) == 1
-        else '<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg" />\n  <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg" />\n  <img alt="Selected works index" src="./assets/works-light.svg" width="100%" />\n</picture>'
+        else f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="{raw_base}/works-dark.svg" />\n  <source media="(prefers-color-scheme: light)" srcset="{raw_base}/works-light.svg" />\n  <img alt="Selected works index" src="{raw_base}/works-light.svg" width="100%" />\n</picture>'
     )
-    contact_note = cfg.get("contact_note", "")
-    contact_note_md = f"\n<sub>{esc(contact_note)}</sub>\n" if contact_note else ""
 
     return f'''<div align="center">
 
 <!-- HERO GENGA SHEET (Auto light/dark) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="{esc(cfg["display_name"])} banner" src="./assets/header-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="{raw_base}/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="{raw_base}/header-light.svg" />
+  <img alt="{esc(cfg["display_name"])} banner" src="{raw_base}/header-light.svg" width="100%" />
 </picture>
 
 <br/>
 
 <!-- CHARACTER SPEC -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-  <img alt="Character spec sheet" src="./assets/about-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="{raw_base}/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="{raw_base}/about-light.svg" />
+  <img alt="Character spec sheet" src="{raw_base}/about-light.svg" width="100%" />
 </picture>
+
+<br/>
+
+<!-- CONTACT DUO PANELS (Direct Mail + AI Assistant Mail) -->
+<p>
+  <a href="mailto:yuxxmyxx@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="{raw_base}/contact-direct-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="{raw_base}/contact-direct-light.svg" />
+      <img alt="Direct Email yuxxmyxx@gmail.com" src="{raw_base}/contact-direct-light.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="mailto:ilkeyou@muse.ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="{raw_base}/contact-ai-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="{raw_base}/contact-ai-light.svg" />
+      <img alt="AI Assistant Email ilkeyou@muse.ai" src="{raw_base}/contact-ai-light.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
 <br/>
 
@@ -642,9 +693,9 @@ def build_readme(cfg: dict, has_live_snake: bool) -> str:
 
 <!-- GITHUB STATS (Generated locally via GitHub Actions) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img alt="GitHub stats" src="./assets/stats-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="{raw_base}/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="{raw_base}/stats-light.svg" />
+  <img alt="GitHub stats" src="{raw_base}/stats-light.svg" width="100%" />
 </picture>
 
 <br/>
@@ -662,21 +713,13 @@ def build_readme(cfg: dict, has_live_snake: bool) -> str:
 <!-- EASTER EGG TRIPTYCH -->
 <a href="{esc(cfg["easter_egg"]["url"])}">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/easter-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/easter-light.svg" />
-    <img alt="Genga easter egg triptych" src="./assets/easter-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="{raw_base}/easter-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="{raw_base}/easter-light.svg" />
+    <img alt="Genga easter egg triptych" src="{raw_base}/easter-light.svg" width="100%" />
   </picture>
 </a>
 
-<br/>
-
-### `COLOPHON // CONNECT · 联系邮箱`
-
-<p>
-  {social_badges}
-</p>
-{contact_note_md}
-<br/>
+<br/><br/>
 
 <sub>© {dt.date.today().year} {esc(cfg["display_name"])} · <a href="https://github.com/{esc(username)}">{esc(cfg["handle"])}</a> · Ink &amp; Cobalt Flame</sub>
 
@@ -704,6 +747,32 @@ def main() -> None:
     for mode in ("light", "dark"):
         (ASSETS_DIR / f"header-{mode}.svg").write_text(build_header_svg(cfg, mode, today), encoding="utf-8")
         (ASSETS_DIR / f"about-{mode}.svg").write_text(build_about_svg(cfg, mode), encoding="utf-8")
+        (ASSETS_DIR / f"contact-direct-{mode}.svg").write_text(
+            build_contact_card_svg(
+                cfg,
+                mode,
+                header_label="DIRECT MAIL // 个人直联",
+                tag_right="01",
+                email="yuxxmyxx@gmail.com",
+                subtitle="开发交流 / 问题反馈 / 随时直邮",
+                cta_label="SEND MAIL ↗",
+                accent_bar=False,
+            ),
+            encoding="utf-8",
+        )
+        (ASSETS_DIR / f"contact-ai-{mode}.svg").write_text(
+            build_contact_card_svg(
+                cfg,
+                mode,
+                header_label="AI ASSISTANT // 助手转达",
+                tag_right="AI · 02",
+                email="ilkeyou@muse.ai",
+                subtitle="想交流的内容发这里，AI 助手会汇总转达",
+                cta_label="MAIL AI ↗",
+                accent_bar=True,
+            ),
+            encoding="utf-8",
+        )
         (ASSETS_DIR / f"works-{mode}.svg").write_text(build_works_svg(cfg, mode), encoding="utf-8")
         (ASSETS_DIR / f"stats-{mode}.svg").write_text(
             build_stats_svg(cfg, stats, mode, source_label), encoding="utf-8"

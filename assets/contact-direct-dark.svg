@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="136" viewBox="0 0 444 136" role="img" aria-label="DIRECT MAIL // 个人直联 — yuxxmyxx@gmail.com">
+  <rect x="6" y="8" width="432" height="122" fill="#3B82F6" opacity="0.16" />
+  <rect x="2" y="4" width="432" height="122" fill="#131824" stroke="#F4F7FB" stroke-width="2" />
+  <rect x="2" y="4" width="432" height="28" fill="#F4F7FB" />
+  <rect x="2" y="4" width="10" height="28" fill="#3B82F6" />
+  <text x="22" y="22" fill="#0B0E14" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10.5" font-weight="800" letter-spacing="1.5">DIRECT MAIL // 个人直联</text>
+  <text x="420" y="22" text-anchor="end" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.2">01</text>
+
+  <text x="22" y="66" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="19.5" font-weight="900" letter-spacing="0.4">yuxxmyxx@gmail.com</text>
+  <rect x="22" y="74" width="76" height="3" fill="#3B82F6" />
+  <text x="22" y="98" fill="#8B95A8" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="500">开发交流 / 问题反馈 / 随时直邮</text>
+
+  <rect x="318" y="88" width="102" height="24" fill="#3B82F6" />
+  <text x="369" y="104" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.1">SEND MAIL ↗</text>
+</svg>

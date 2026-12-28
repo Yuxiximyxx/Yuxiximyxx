@@ -13,7 +13,7 @@
   <!-- Panel B: Frame Progress -->
   <rect x="308" y="10" width="284" height="148" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
   <rect x="308" y="10" width="284" height="24" fill="#0B0D12" />
-  <text x="322" y="26" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.4">FRAME PROGRESS · 当前绘制</text>
+  <text x="322" y="26" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.4">FRAME PROGRESS · 当前绘制</text>
   <text x="322" y="60" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" letter-spacing="1">CUT 01 · ANDROID · IN-BETWEENING</text>
   <text x="322" y="84" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700">MIUIX Liquid Glass &amp; LSPosed</text>
   <text x="322" y="114" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700">KEYFRAME SYNC</text>
@@ -32,6 +32,6 @@
   <text x="620" y="26" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.4">KEYFRAME 01 · 隐藏原画库</text>
   <text x="748" y="84" text-anchor="middle" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="30" font-weight="900" letter-spacing="3">24 FPS</text>
   <text x="748" y="108" text-anchor="middle" fill="#525B6C" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12">探索仓库与更多原画级模块实验</text>
-  <rect x="678" y="120" width="140" height="22" fill="#0B0D12" />
-  <text x="748" y="135" text-anchor="middle" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.2">OPEN ARCHIVE →</text>
+  <rect x="678" y="120" width="140" height="22" fill="#2563EB" />
+  <text x="748" y="135" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.2">OPEN ARCHIVE →</text>
 </svg>

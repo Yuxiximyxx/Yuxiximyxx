@@ -2,19 +2,39 @@
 
 <!-- HERO GENGA SHEET (Auto light/dark) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="慕小乐 banner" src="./assets/header-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/header-light.svg" />
+  <img alt="慕小乐 banner" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/header-light.svg" width="100%" />
 </picture>
 
 <br/>
 
 <!-- CHARACTER SPEC -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
-  <img alt="Character spec sheet" src="./assets/about-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/about-light.svg" />
+  <img alt="Character spec sheet" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/about-light.svg" width="100%" />
 </picture>
+
+<br/>
+
+<!-- CONTACT DUO PANELS (Direct Mail + AI Assistant Mail) -->
+<p>
+  <a href="mailto:yuxxmyxx@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-direct-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-direct-light.svg" />
+      <img alt="Direct Email yuxxmyxx@gmail.com" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-direct-light.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="mailto:ilkeyou@muse.ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-ai-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-ai-light.svg" />
+      <img alt="AI Assistant Email ilkeyou@muse.ai" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-ai-light.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
 <br/>
 
@@ -37,9 +57,9 @@
 
 <a href="https://github.com/Yuxiximyxx/MagicCube">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/works-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/works-light.svg" />
-    <img alt="Selected works index" src="./assets/works-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/works-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/works-light.svg" />
+    <img alt="Selected works index" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/works-light.svg" width="100%" />
   </picture>
 </a>
 
@@ -49,9 +69,9 @@
 
 <!-- GITHUB STATS (Generated locally via GitHub Actions) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-  <img alt="GitHub stats" src="./assets/stats-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/stats-light.svg" />
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/stats-light.svg" width="100%" />
 </picture>
 
 <br/>
@@ -59,9 +79,9 @@
 ### `TIMELINE // CONTRIBUTION SNAKE · 提交轨迹`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
-  <img alt="Contribution snake" src="./assets/snake-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/snake-light.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/snake-light.svg" width="100%" />
 </picture>
 
 <br/>
@@ -69,24 +89,13 @@
 <!-- EASTER EGG TRIPTYCH -->
 <a href="https://github.com/Yuxiximyxx?tab=repositories">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/easter-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/easter-light.svg" />
-    <img alt="Genga easter egg triptych" src="./assets/easter-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/easter-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/easter-light.svg" />
+    <img alt="Genga easter egg triptych" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/easter-light.svg" width="100%" />
   </picture>
 </a>
 
-<br/>
-
-### `COLOPHON // CONNECT · 联系邮箱`
-
-<p>
-  <a href="mailto:yuxxmyxx@gmail.com"><img src="https://img.shields.io/badge/EMAIL_%C2%B7_yuxxmyxx%40gmail.com-0B0D12?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="EMAIL · yuxxmyxx@gmail.com" /></a>
-  <a href="mailto:ilkeyou@muse.ai"><img src="https://img.shields.io/badge/AI_ASSISTANT_%C2%B7_ilkeyou%40muse.ai-0B0D12?style=for-the-badge&logo=maildotru&logoColor=60A5FA" alt="AI ASSISTANT · ilkeyou@muse.ai" /></a>
-</p>
-
-<sub>直接交流可发 yuxxmyxx@gmail.com；发给 ilkeyou@muse.ai 的邮件会由 AI 助手汇总转达。</sub>
-
-<br/>
+<br/><br/>
 
 <sub>© 2026 慕小乐 · <a href="https://github.com/Yuxiximyxx">@Yuxiximyxx</a> · Ink &amp; Cobalt Flame</sub>
 
