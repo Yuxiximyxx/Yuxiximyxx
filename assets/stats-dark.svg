@@ -3,27 +3,27 @@
   <rect x="10" y="10" width="880" height="32" fill="#F4F7FB" />
   <rect x="10" y="10" width="10" height="32" fill="#3B82F6" />
   <text x="32" y="31" fill="#0B0E14" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11.5" font-weight="700" letter-spacing="2">SHEET 03 // TELEMETRY · 原画数据</text>
-  <text x="872" y="31" text-anchor="end" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.4">SYNC ON ACTIONS</text>
+  <text x="872" y="31" text-anchor="end" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.4">UPDATED 2026-12-28</text>
 
   
     <text x="34" y="88" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">STARS</text>
-    <text x="34" y="128" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="24" font-weight="900">LIVE</text>
+    <text x="34" y="128" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="30" font-weight="900">19</text>
     <rect x="34" y="140" width="52" height="3" fill="#3B82F6" />
     <text x="150" y="88" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">COMMITS</text>
     <text x="150" y="128" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="24" font-weight="900">LIVE</text>
     <rect x="150" y="140" width="52" height="3" fill="#3B82F6" />
     <text x="266" y="88" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">REPOS</text>
-    <text x="266" y="128" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="24" font-weight="900">LIVE</text>
+    <text x="266" y="128" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="30" font-weight="900">40</text>
     <rect x="266" y="140" width="52" height="3" fill="#3B82F6" />
     <text x="382" y="88" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">FOLLOWERS</text>
-    <text x="382" y="128" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="24" font-weight="900">LIVE</text>
+    <text x="382" y="128" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="30" font-weight="900">4</text>
     <rect x="382" y="140" width="52" height="3" fill="#3B82F6" />
 
   <line x1="504" y1="54" x2="504" y2="180" stroke="#F4F7FB" stroke-width="1.3" stroke-dasharray="4 4" />
 
   <text x="528" y="76" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.6">TOP LANGUAGES // 语言占比</text>
   <rect x="528" y="90" width="336" height="16" fill="#232B3A" stroke="#F4F7FB" stroke-width="1.2" />
-  <rect x="528" y="90" width="181" height="16" fill="#3B82F6" /><rect x="709" y="90" width="74" height="16" fill="#F4F7FB" /><rect x="783" y="90" width="47" height="16" fill="#94A3B8" /><rect x="830" y="90" width="34" height="16" fill="#64748B" />
+  <rect x="528" y="90" width="309" height="16" fill="#3B82F6" /><rect x="837" y="90" width="13" height="16" fill="#F4F7FB" /><rect x="850" y="90" width="14" height="16" fill="#94A3B8" />
   <rect x="528" y="90" width="336" height="16" fill="none" stroke="#F4F7FB" stroke-width="1.2" />
-  <rect x="528" y="123" width="10" height="10" fill="#3B82F6" stroke="#F4F7FB" stroke-width="0.6" /><text x="544" y="132" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Kotlin <tspan fill="#8B95A8">54%</tspan></text><rect x="700" y="123" width="10" height="10" fill="#F4F7FB" stroke="#F4F7FB" stroke-width="0.6" /><text x="716" y="132" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Java <tspan fill="#8B95A8">22%</tspan></text><rect x="528" y="147" width="10" height="10" fill="#94A3B8" stroke="#F4F7FB" stroke-width="0.6" /><text x="544" y="156" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Dart <tspan fill="#8B95A8">14%</tspan></text><rect x="700" y="147" width="10" height="10" fill="#64748B" stroke="#F4F7FB" stroke-width="0.6" /><text x="716" y="156" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">YAML / CI <tspan fill="#8B95A8">10%</tspan></text>
+  <rect x="528" y="123" width="10" height="10" fill="#3B82F6" stroke="#F4F7FB" stroke-width="0.6" /><text x="544" y="132" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Kotlin <tspan fill="#8B95A8">92%</tspan></text><rect x="700" y="123" width="10" height="10" fill="#F4F7FB" stroke="#F4F7FB" stroke-width="0.6" /><text x="716" y="132" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Python <tspan fill="#8B95A8">4%</tspan></text><rect x="528" y="147" width="10" height="10" fill="#94A3B8" stroke="#F4F7FB" stroke-width="0.6" /><text x="544" y="156" fill="#F4F7FB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="11" font-weight="600">Rust <tspan fill="#8B95A8">4%</tspan></text>
 </svg>
