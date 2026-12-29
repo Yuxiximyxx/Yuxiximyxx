@@ -35,7 +35,7 @@
 
   <!-- Top tap-bar labels -->
   <text x="20" y="19" fill="#8B95A8" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.5" font-weight="700" letter-spacing="1.6">GENGA LAYOUT // SCENE 01 · CUT 001</text>
-  <text x="880" y="19" text-anchor="end" fill="#3B82F6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">KEYFRAME A · 2026-12-28</text>
+  <text x="880" y="19" text-anchor="end" fill="#3B82F6" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">KEYFRAME A · 2026-12-29</text>
 
   <!-- Inner composition frame (action safe + title safe lines) -->
   <rect x="20" y="44" width="860" height="212" fill="#131824" fill-opacity="0.92" stroke="#F4F7FB" stroke-width="2.2" />
