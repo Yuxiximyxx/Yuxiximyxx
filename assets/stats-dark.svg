@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="GitHub Stats">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="408" viewBox="0 0 560 408" role="img" aria-label="GitHub Stats">
   <defs>
     <clipPath id="clip-stats-dark">
-      <rect x="8" y="8" width="544" height="364" rx="24" />
+      <rect x="8" y="8" width="544" height="392" rx="24" />
     </clipPath>
     <linearGradient id="bg-stats-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070d14" />
@@ -36,49 +36,49 @@
   </defs>
   <!-- Liquid Glass Card Base -->
   <g clip-path="url(#clip-stats-dark)">
-    <rect x="8" y="8" width="544" height="364" rx="24" fill="url(#bg-stats-dark)" />
-    <rect x="8" y="8" width="544" height="364" fill="url(#mesh-a-stats-dark)" />
-    <rect x="8" y="8" width="544" height="364" fill="url(#mesh-b-stats-dark)" />
-    <rect x="8" y="8" width="544" height="364" rx="24" fill="#0e1824" fill-opacity="0.84" />
+    <rect x="8" y="8" width="544" height="392" rx="24" fill="url(#bg-stats-dark)" />
+    <rect x="8" y="8" width="544" height="392" fill="url(#mesh-a-stats-dark)" />
+    <rect x="8" y="8" width="544" height="392" fill="url(#mesh-b-stats-dark)" />
+    <rect x="8" y="8" width="544" height="392" rx="24" fill="#0e1824" fill-opacity="0.84" />
     <!-- Top specular glass highlight -->
     <rect x="9" y="9" width="542" height="52" rx="23" fill="url(#top-sheen-stats-dark)" opacity="0.55" />
     <line x1="34" y1="9.5" x2="526" y2="9.5" stroke="#bae6fd" stroke-opacity="0.18" stroke-width="1.2" />
   </g>
-  <rect x="8" y="8" width="544" height="364" rx="24" fill="none" stroke="url(#rim-stats-dark)" stroke-width="1.4" />
+  <rect x="8" y="8" width="544" height="392" rx="24" fill="none" stroke="url(#rim-stats-dark)" stroke-width="1.4" />
 
   <text x="30" y="46" fill="#38bdf8" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1">03 · GITHUB STATS · 开源数据</text>
-  <text x="530" y="46" text-anchor="end" fill="#7088a1" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">SYNC ON ACTIONS</text>
+  <text x="530" y="46" text-anchor="end" fill="#7088a1" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">GRAPHQL · 2026-12-31</text>
 
   
   <g transform="translate(30, 66)">
     <rect width="242" height="82" rx="16" fill="#132131" fill-opacity="0.78" stroke="#e0f2fe" stroke-opacity="0.14" stroke-width="1" />
     <text x="16" y="27" fill="#7088a1" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="0.9">STARS</text>
-    <text x="16" y="64" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800">LIVE</text>
+    <text x="16" y="64" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800">19</text>
     <rect x="200" y="22" width="26" height="4" rx="2" fill="url(#accent-grad-stats-dark)" />
   </g>
   <g transform="translate(288, 66)">
     <rect width="242" height="82" rx="16" fill="#132131" fill-opacity="0.78" stroke="#e0f2fe" stroke-opacity="0.14" stroke-width="1" />
     <text x="16" y="27" fill="#7088a1" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="0.9">COMMITS · 1Y</text>
-    <text x="16" y="64" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800">LIVE</text>
+    <text x="16" y="64" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800">572</text>
     <rect x="200" y="22" width="26" height="4" rx="2" fill="url(#accent-grad-stats-dark)" />
   </g>
   <g transform="translate(30, 160)">
     <rect width="242" height="82" rx="16" fill="#132131" fill-opacity="0.78" stroke="#e0f2fe" stroke-opacity="0.14" stroke-width="1" />
     <text x="16" y="27" fill="#7088a1" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="0.9">PUBLIC REPOS</text>
-    <text x="16" y="64" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800">LIVE</text>
+    <text x="16" y="64" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800">42</text>
     <rect x="200" y="22" width="26" height="4" rx="2" fill="url(#accent-grad-stats-dark)" />
   </g>
   <g transform="translate(288, 160)">
     <rect width="242" height="82" rx="16" fill="#132131" fill-opacity="0.78" stroke="#e0f2fe" stroke-opacity="0.14" stroke-width="1" />
     <text x="16" y="27" fill="#7088a1" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="0.9">FOLLOWERS</text>
-    <text x="16" y="64" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800">LIVE</text>
+    <text x="16" y="64" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="800">4</text>
     <rect x="200" y="22" width="26" height="4" rx="2" fill="url(#accent-grad-stats-dark)" />
   </g>
 
   <text x="30" y="268" fill="#7088a1" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="0.9">TOP LANGUAGES · 语言占比</text>
   <g clip-path="url(#bar-clip-stats-dark)">
     <rect x="30" y="282" width="500" height="12" fill="#162638" />
-    <rect x="30" y="282" width="270" height="12" fill="#38bdf8" /><rect x="300" y="282" width="110" height="12" fill="#22d3ee" /><rect x="410" y="282" width="70" height="12" fill="#0284c7" /><rect x="480" y="282" width="50" height="12" fill="#64748b" />
+    <rect x="30" y="282" width="455" height="12" fill="#38bdf8" /><rect x="485" y="282" width="20" height="12" fill="#22d3ee" /><rect x="505" y="282" width="15" height="12" fill="#0284c7" /><rect x="520" y="282" width="8" height="12" fill="#64748b" /><rect x="528" y="282" width="8" height="12" fill="#475569" />
   </g>
-  <circle cx="36" cy="315" r="5" fill="#38bdf8" /><text x="48" y="320" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">Kotlin <tspan fill="#7088a1" font-weight="600">54%</tspan></text><circle cx="294" cy="315" r="5" fill="#22d3ee" /><text x="306" y="320" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">Java <tspan fill="#7088a1" font-weight="600">22%</tspan></text><circle cx="36" cy="343" r="5" fill="#0284c7" /><text x="48" y="348" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">Dart <tspan fill="#7088a1" font-weight="600">14%</tspan></text><circle cx="294" cy="343" r="5" fill="#64748b" /><text x="306" y="348" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">YAML <tspan fill="#7088a1" font-weight="600">10%</tspan></text>
+  <circle cx="36" cy="315" r="5" fill="#38bdf8" /><text x="48" y="320" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">Kotlin <tspan fill="#7088a1" font-weight="600">91%</tspan></text><circle cx="294" cy="315" r="5" fill="#22d3ee" /><text x="306" y="320" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">Rust <tspan fill="#7088a1" font-weight="600">4%</tspan></text><circle cx="36" cy="343" r="5" fill="#0284c7" /><text x="48" y="348" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">Java <tspan fill="#7088a1" font-weight="600">3%</tspan></text><circle cx="294" cy="343" r="5" fill="#64748b" /><text x="306" y="348" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">Fluent <tspan fill="#7088a1" font-weight="600">1%</tspan></text><circle cx="36" cy="371" r="5" fill="#475569" /><text x="48" y="376" fill="#ebf4fc" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">HTML <tspan fill="#7088a1" font-weight="600">1%</tspan></text>
 </svg>

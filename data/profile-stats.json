@@ -1,40 +1,51 @@
 {
   "schema_version": 1,
   "username": "Yuxiximyxx",
-  "updated_at": "2026-12-31T04:09:46Z",
+  "updated_at": "2026-12-31T04:11:07Z",
   "date": "2026-12-31",
-  "source": "fallback",
+  "source": "graphql",
   "stats": {
-    "public_repos": "LIVE",
-    "followers": "LIVE",
-    "stars": "LIVE",
-    "commits_year": "LIVE",
+    "public_repos": 42,
+    "followers": 4,
+    "stars": 19,
+    "commits_year": 572,
     "languages": [
       {
         "name": "Kotlin",
-        "pct": 54
+        "pct": 91
+      },
+      {
+        "name": "Rust",
+        "pct": 4
       },
       {
         "name": "Java",
-        "pct": 22
+        "pct": 3
       },
       {
-        "name": "Dart",
-        "pct": 14
+        "name": "Fluent",
+        "pct": 1
       },
       {
-        "name": "YAML",
-        "pct": 10
+        "name": "HTML",
+        "pct": 1
       }
     ]
   },
   "repos": {
     "MagicCube": {
-      "stars": null,
+      "stars": 2,
       "version": "v1.20.1",
       "url": "https://github.com/Yuxiximyxx/MagicCube",
-      "release_url": "https://github.com/Yuxiximyxx/MagicCube/releases",
-      "pushed_at": null
+      "release_url": "https://github.com/Yuxiximyxx/MagicCube/releases/tag/v1.20.1",
+      "pushed_at": "2026-12-27T14:23:16Z"
+    },
+    "Marea": {
+      "stars": 2,
+      "version": "v1.11.0",
+      "url": "https://github.com/Yuxiximyxx/Marea",
+      "release_url": "https://github.com/Yuxiximyxx/Marea/releases/tag/v1.11.0",
+      "pushed_at": "2026-12-30T05:28:56Z"
     }
   }
 }
