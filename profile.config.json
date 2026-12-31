@@ -2,41 +2,38 @@
   "username": "Yuxiximyxx",
   "display_name": "慕小乐",
   "handle": "@Yuxiximyxx",
-  "sheet_no": "CUT 001",
-  "scene_no": "SCENE 01",
-  "tagline_en": "ANDROID DEVELOPER / MIUIX & LSPOSED",
-  "tagline_zh": "Android 开发者 · 折腾 MIUIX 液态玻璃界面与 LSPosed 模块",
-  "onomatopoeia": "シュッ!",
-  "stamp": {
-    "line1": "ANDROID",
-    "line2": "BUILDER",
-    "badge": "KEYFRAME ★"
-  },
+  "homepage_url": "https://muxiaole.top",
+  "homepage_label": "muxiaole.top",
+  "tagline_en": "ANDROID OPEN-SOURCE DEVELOPER",
+  "tagline_zh": "专注交互手感与系统定制 · MIUIX 液态玻璃 & LSPosed",
   "about": {
-    "role": "Android Developer",
+    "role": "Android 开源开发者",
     "location": "UTC+8",
-    "building": "MIUIX 液态玻璃界面 & LSPosed 模块",
-    "focus": "Kotlin · Java · Jetpack Compose · Miuix-KMP · Flutter",
-    "workflow": "LSPosed · GitHub Actions · 善用 AI 工具辅助开发"
+    "focus": "Kotlin · Jetpack Compose · Miuix-KMP · Flutter",
+    "workflow": "LSPosed · GitHub Actions · AI 辅助开发"
   },
   "tech_stack": [
-    { "name": "Kotlin", "logo": "kotlin" },
-    { "name": "Java", "logo": "openjdk" },
-    { "name": "Jetpack Compose", "logo": "jetpackcompose" },
-    { "name": "Miuix-KMP", "logo": "kotlin" },
-    { "name": "LSPosed", "logo": "android" },
-    { "name": "Flutter", "logo": "flutter" },
-    { "name": "GitHub Actions", "logo": "githubactions" },
-    { "name": "AI Assisted", "logo": "sparkles" }
+    { "name": "Kotlin", "category": "lang" },
+    { "name": "Java", "category": "lang" },
+    { "name": "Jetpack Compose", "category": "ui" },
+    { "name": "Miuix-KMP", "category": "ui" },
+    { "name": "LSPosed", "category": "system" },
+    { "name": "Flutter", "category": "ui" },
+    { "name": "GitHub Actions", "category": "ops" },
+    { "name": "AI Assisted", "category": "ops" }
   ],
+  "tracked_repos": ["MagicCube", "Marea", "TiebaLite", "LiquidTab"],
   "featured_works": [
     {
-      "chapter": "CUT.01",
+      "repo": "MagicCube",
+      "chapter": "01",
       "name": "MagicCube（魔方）",
       "subtitle": "荣耀手机功能合集 · 18 个 LSPosed 模块合一",
       "desc": "锁屏岛、光栅壁纸、90:10 分屏等 18 项系统增强特性一站整合",
       "tag": "Kotlin / LSPosed",
       "highlights": ["18 MODULES", "锁屏岛", "光栅壁纸", "90:10 分屏", "HONOR"],
+      "fallback_version": "v1.20.1",
+      "fallback_stars": null,
       "url": "https://github.com/Yuxiximyxx/MagicCube"
     }
   ],
@@ -49,41 +46,40 @@
       { "name": "Kotlin", "pct": 54 },
       { "name": "Java", "pct": 22 },
       { "name": "Dart", "pct": 14 },
-      { "name": "YAML / CI", "pct": 10 }
+      { "name": "YAML", "pct": 10 }
     ]
   },
-  "status": {
-    "mood": "IN-BETWEENING",
-    "now_playing": "MIUIX Liquid Glass & LSPosed",
-    "progress": 86,
-    "track_label": "CUT 01 · ANDROID"
+  "contacts": {
+    "direct": {
+      "label": "DIRECT MAIL · 个人直联",
+      "tag": "01",
+      "email": "yuxxmyxx@gmail.com",
+      "subtitle": "开发交流 / 问题反馈 / 随时直邮",
+      "cta": "SEND MAIL ↗"
+    },
+    "ai": {
+      "label": "AI ASSISTANT · 助手转达",
+      "tag": "AI",
+      "email": "ilkeyou@muse.ai",
+      "subtitle": "发给这里的邮件会由 AI 助手汇总转达",
+      "cta": "MAIL AI ↗"
+    }
   },
   "quote_featured": {
     "zh": "这是最好的时代，也是最坏的时代。",
     "en": "It was the best of times, it was the worst of times.",
     "author": "Charles Dickens · 《双城记》"
   },
-  "easter_egg": {
-    "label": "KEYFRAME 01",
-    "hint": "探索仓库与更多原画级模块实验",
-    "url": "https://github.com/Yuxiximyxx?tab=repositories"
+  "footer_cta": {
+    "title": "深度体验请往个人主页",
+    "subtitle": "18 模块可点亮矩阵 · 液态玻璃交互 · 开发手记与彩蛋",
+    "button": "muxiaole.top ↗",
+    "url": "https://muxiaole.top"
   },
-  "socials": [
-    {
-      "label": "EMAIL · yuxxmyxx@gmail.com",
-      "url": "mailto:yuxxmyxx@gmail.com",
-      "logo": "gmail"
-    },
-    {
-      "label": "AI ASSISTANT · ilkeyou@muse.ai",
-      "url": "mailto:ilkeyou@muse.ai",
-      "logo": "maildotru"
-    }
-  ],
-  "contact_note": "直接交流可发 yuxxmyxx@gmail.com；发给 ilkeyou@muse.ai 的邮件会由 AI 助手汇总转达。",
   "theme": {
-    "accent": "#3B82F6",
-    "accent_deep": "#2563EB",
-    "accent_glow": "#93C5FD"
+    "light_accent": "#0284c7",
+    "light_accent_2": "#06b6d4",
+    "dark_accent": "#38bdf8",
+    "dark_accent_2": "#22d3ee"
   }
 }

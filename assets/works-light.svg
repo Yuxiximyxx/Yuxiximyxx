@@ -1,39 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="278" viewBox="0 0 560 278" role="img" aria-label="Featured Work — MagicCube（魔方）">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="284" viewBox="0 0 560 284" role="img" aria-label="Selected Work — MagicCube（魔方） v1.20.1 ★ LIVE">
   <defs>
-    <pattern id="work-grid-light" width="12" height="12" patternUnits="userSpaceOnUse">
-      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#3B82F6" stroke-width="0.55" opacity="0.2" />
-    </pattern>
+    <clipPath id="clip-works-light">
+      <rect x="8" y="8" width="544" height="268" rx="24" />
+    </clipPath>
+    <linearGradient id="bg-works-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#edf4f9" />
+      <stop offset="100%" stop-color="#e4f0f9" />
+    </linearGradient>
+    <radialGradient id="mesh-a-works-light" cx="14%" cy="12%" r="60%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="mesh-b-works-light" cx="88%" cy="86%" r="58%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rim-works-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="36%" stop-color="#38bdf8" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0b1523" stop-opacity="0.10" />
+    </linearGradient>
+    <linearGradient id="accent-grad-works-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="top-sheen-works-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
   </defs>
+  <!-- Liquid Glass Card Base -->
+  <g clip-path="url(#clip-works-light)">
+    <rect x="8" y="8" width="544" height="268" rx="24" fill="url(#bg-works-light)" />
+    <rect x="8" y="8" width="544" height="268" fill="url(#mesh-a-works-light)" />
+    <rect x="8" y="8" width="544" height="268" fill="url(#mesh-b-works-light)" />
+    <rect x="8" y="8" width="544" height="268" rx="24" fill="#ffffff" fill-opacity="0.74" />
+    <!-- Top specular glass highlight -->
+    <rect x="9" y="9" width="542" height="52" rx="23" fill="url(#top-sheen-works-light)" opacity="0.55" />
+    <line x1="34" y1="9.5" x2="526" y2="9.5" stroke="#ffffff" stroke-opacity="0.92" stroke-width="1.2" />
+  </g>
+  <rect x="8" y="8" width="544" height="268" rx="24" fill="none" stroke="url(#rim-works-light)" stroke-width="1.4" />
 
-  <rect x="14" y="14" width="536" height="254" fill="#2563EB" opacity="0.16" />
-  <rect x="10" y="10" width="536" height="254" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
+  <!-- Top Bar: Section Title + Synced Release & Stars Pills -->
+  <text x="30" y="46" fill="#0284c7" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" letter-spacing="1">01 · SELECTED WORK · 代表项目</text>
 
-  <!-- Top keyframe header bar -->
-  <rect x="10" y="10" width="536" height="42" fill="#F8FAFC" />
-  <line x1="10" y1="52" x2="546" y2="52" stroke="#0B0D12" stroke-width="1.8" />
-  <rect x="10" y="10" width="104" height="42" fill="#2563EB" />
-  <text x="62" y="36" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="15" font-weight="900" letter-spacing="1.4">CUT.01</text>
-  <text x="128" y="36" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">KOTLIN / LSPOSED</text>
-  <text x="530" y="36" text-anchor="end" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="13.5" font-weight="800" letter-spacing="1">FLAGSHIP ↗</text>
-
-  <!-- Cube emblem box -->
-  <rect x="28" y="70" width="84" height="84" fill="#F8FAFC" stroke="#0B0D12" stroke-width="1.6" />
-  <rect x="28" y="70" width="84" height="84" fill="url(#work-grid-light)" />
-  <g transform="translate(70,112)" fill="none" stroke="#0B0D12" stroke-width="2">
-    <polygon points="0,-26 24,-13 24,13 0,26 -24,13 -24,-13" fill="#FFFFFF" />
-    <line x1="0" y1="0" x2="0" y2="26" />
-    <line x1="0" y1="0" x2="24" y2="-13" />
-    <line x1="0" y1="0" x2="-24" y2="-13" />
-    <circle cx="0" cy="0" r="5" fill="#2563EB" stroke="none" />
-    <circle cx="0" cy="0" r="2" fill="#FFFFFF" stroke="none" />
+  <g transform="translate(372, 27)">
+    <rect width="76" height="26" rx="13" fill="#0284c7" fill-opacity="0.10" stroke="#0284c7" stroke-opacity="0.28" stroke-width="1" />
+    <text x="38.0" y="17.5" text-anchor="middle" fill="#0284c7" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="800">v1.20.1</text>
+  </g>
+  <g transform="translate(456, 27)">
+    <rect width="74" height="26" rx="13" fill="#ffffff" fill-opacity="0.84" stroke="#0b1523" stroke-opacity="0.09" stroke-width="1" />
+    <text x="37.0" y="17.5" text-anchor="middle" fill="#0b1523" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">★ LIVE</text>
   </g>
 
-  <!-- Title & subtitle -->
-  <text x="128" y="106" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="27" font-weight="900">MagicCube（魔方）</text>
-  <text x="128" y="140" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="600">荣耀手机功能合集 · 18 个 LSPosed 模块合一</text>
+  <!-- Cube Liquid Glass Emblem -->
+  <g transform="translate(30, 70)">
+    <rect width="68" height="68" rx="18" fill="#e8f3fc" fill-opacity="0.62" stroke="#0284c7" stroke-opacity="0.28" stroke-width="1.2" />
+    <g transform="translate(34, 34)" fill="none" stroke="url(#accent-grad-works-light)" stroke-width="2" stroke-linejoin="round">
+      <polygon points="0,-21 19,-10.5 19,10.5 0,21 -19,10.5 -19,-10.5" fill="#0284c7" fill-opacity="0.10" />
+      <line x1="0" y1="0" x2="0" y2="21" />
+      <line x1="0" y1="0" x2="19" y2="-10.5" />
+      <line x1="0" y1="0" x2="-19" y2="-10.5" />
+      <circle cx="0" cy="0" r="3.8" fill="#0284c7" stroke="none" />
+    </g>
+  </g>
 
-  <!-- Full-width description -->
-  <text x="28" y="188" fill="#525B6C" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500">锁屏岛、光栅壁纸、90:10 分屏等 18 项系统增强特性一站整合</text>
+  <!-- Title & Subtitle -->
+  <text x="114" y="100" fill="#0b1523" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'MiSans', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="800">MagicCube（魔方）</text>
+  <text x="114" y="128" fill="#3f5268" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'MiSans', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="600">荣耀手机功能合集 · 18 个 LSPosed 模块合一</text>
 
-  <rect x="28" y="214" width="107" height="30" fill="none" stroke="#0B0D12" stroke-width="1.5" /><text x="81" y="234" text-anchor="middle" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700">18 MODULES</text><rect x="145" y="214" width="64" height="30" fill="none" stroke="#0B0D12" stroke-width="1.5" /><text x="177" y="234" text-anchor="middle" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700">锁屏岛</text><rect x="219" y="214" width="78" height="30" fill="none" stroke="#0B0D12" stroke-width="1.5" /><text x="258" y="234" text-anchor="middle" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700">光栅壁纸</text><rect x="307" y="214" width="101" height="30" fill="none" stroke="#0B0D12" stroke-width="1.5" /><text x="357" y="234" text-anchor="middle" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700">90:10 分屏</text><rect x="418" y="214" width="64" height="30" fill="none" stroke="#0B0D12" stroke-width="1.5" /><text x="450" y="234" text-anchor="middle" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700">HONOR</text>
+  <!-- Full-Width Description -->
+  <text x="30" y="166" fill="#3f5268" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'MiSans', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="500">锁屏岛、光栅壁纸、90:10 分屏等 18 项系统增强特性一站整合</text>
+
+  <!-- Highlights Glass Capsules -->
+  <rect x="30" y="186" width="107" height="30" rx="15" fill="#0284c7" fill-opacity="0.10" stroke="#0284c7" stroke-opacity="0.28" stroke-width="1" /><text x="83.5" y="205.5" text-anchor="middle" fill="#0284c7" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800">18 MODULES</text><rect x="145" y="186" width="67" height="30" rx="15" fill="#ffffff" fill-opacity="0.84" stroke="#0b1523" stroke-opacity="0.09" stroke-width="1" /><text x="178.5" y="205.5" text-anchor="middle" fill="#0b1523" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'MiSans', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600">锁屏岛</text><rect x="220" y="186" width="81" height="30" rx="15" fill="#ffffff" fill-opacity="0.84" stroke="#0b1523" stroke-opacity="0.09" stroke-width="1" /><text x="260.5" y="205.5" text-anchor="middle" fill="#0b1523" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'MiSans', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600">光栅壁纸</text><rect x="309" y="186" width="102" height="30" rx="15" fill="#ffffff" fill-opacity="0.84" stroke="#0b1523" stroke-opacity="0.09" stroke-width="1" /><text x="360.0" y="205.5" text-anchor="middle" fill="#0b1523" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'MiSans', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600">90:10 分屏</text><rect x="419" y="186" width="66" height="30" rx="15" fill="#ffffff" fill-opacity="0.84" stroke="#0b1523" stroke-opacity="0.09" stroke-width="1" /><text x="452.0" y="205.5" text-anchor="middle" fill="#0b1523" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'MiSans', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600">HONOR</text>
+
+  <!-- Bottom Meta Strip -->
+  <line x1="30" y1="234" x2="530" y2="234" stroke="#0b1523" stroke-opacity="0.08" stroke-width="1" />
+  <text x="30" y="260" fill="#5b7087" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">Kotlin / LSPosed</text>
+  <text x="530" y="260" text-anchor="end" fill="#0284c7" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">GitHub Repo &amp; Releases ↗</text>
 </svg>

@@ -1,4 +1,4 @@
-name: Update Genga Profile
+name: Update Liquid Glass Profile
 
 on:
   schedule:
@@ -23,38 +23,38 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate Contribution Snake (Light)
+      - name: Generate Contribution Snake (Light · Blue-Cyan)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake-light.svg?palette=github-light&color_snake=#2563EB&color_dots=#EBEEF3,#CBD5E1,#94A3B8,#475569,#0B0D12
+            assets/snake-light.svg?palette=github-light&color_snake=#0284c7&color_dots=#e2edf5,#bae6fd,#7dd3fc,#38bdf8,#0284c7
 
-      - name: Generate Contribution Snake (Dark)
+      - name: Generate Contribution Snake (Dark · Blue-Cyan)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake-dark.svg?palette=github-dark&color_snake=#3B82F6&color_dots=#161B26,#243044,#475569,#94A3B8,#F4F7FB
+            assets/snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#0f1b29,#16324a,#0369a1,#0ea5e9,#22d3ee
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Regenerate profile SVGs & README
+      - name: Regenerate Liquid Glass SVGs, data/profile-stats.json & README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate.py --fetch-github
 
-      - name: Commit updated profile assets
+      - name: Commit updated profile assets and stats data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/ README.md
+          git add assets/ data/profile-stats.json README.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: update genga profile assets"
+            git commit -m "chore: update liquid glass profile assets and stats"
             git push
           fi
