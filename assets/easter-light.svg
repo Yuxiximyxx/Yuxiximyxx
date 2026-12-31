@@ -1,37 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-label="Genga Easter Egg Triptych">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="452" viewBox="0 0 560 452" role="img" aria-label="Genga Epigraph and Status">
   <!-- Panel A: Epigraph Quote -->
-  <rect x="10" y="10" width="284" height="148" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
-  <rect x="10" y="10" width="284" height="24" fill="#F8FAFC" />
-  <line x1="10" y1="34" x2="294" y2="34" stroke="#0B0D12" stroke-width="1.5" />
-  <text x="24" y="26" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700" letter-spacing="1.4">EPIGRAPH · 扉页语录</text>
-  <text x="24" y="60" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="22" font-weight="900">“</text>
-  <text x="24" y="82" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700">这是最好的时代，也是最坏的时代。</text>
-  <text x="24" y="104" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.8" font-style="italic">It was the best of times,</text>
-  <text x="24" y="119" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="9.8" font-style="italic">it was the worst of times.</text>
-  <text x="24" y="142" fill="#525B6C" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10">— Charles Dickens · 《双城记》</text>
+  <rect x="10" y="10" width="540" height="168" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
+  <rect x="10" y="10" width="540" height="36" fill="#F8FAFC" />
+  <line x1="10" y1="46" x2="550" y2="46" stroke="#0B0D12" stroke-width="1.6" />
+  <text x="28" y="33" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="14" font-weight="800" letter-spacing="1.4">EPIGRAPH · 扉页语录</text>
+  <text x="26" y="84" fill="#2563EB" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="28" font-weight="900">“</text>
+  <text x="52" y="84" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700">这是最好的时代，也是最坏的时代。</text>
+  <text x="28" y="118" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="14.5" font-style="italic">It was the best of times, it was the worst of times.</text>
+  <text x="28" y="152" fill="#525B6C" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="600">— Charles Dickens · 《双城记》</text>
 
   <!-- Panel B: Frame Progress -->
-  <rect x="308" y="10" width="284" height="148" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
-  <rect x="308" y="10" width="284" height="24" fill="#0B0D12" />
-  <text x="322" y="26" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.4">FRAME PROGRESS · 当前绘制</text>
-  <text x="322" y="60" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" letter-spacing="1">CUT 01 · ANDROID · IN-BETWEENING</text>
-  <text x="322" y="84" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700">MIUIX Liquid Glass &amp; LSPosed</text>
-  <text x="322" y="114" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700">KEYFRAME SYNC</text>
-  <text x="520" y="114" text-anchor="end" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="700">86%</text>
-  <rect x="322" y="124" width="196" height="12" fill="#E2E8F0" stroke="#0B0D12" stroke-width="1.2" />
-  <rect x="322" y="124" width="169" height="12" fill="#2563EB" />
-  <!-- Small 4-point star emblem -->
-  <g transform="translate(556,128)">
-    <polygon points="0,-13 3,-3 13,0 3,3 0,13 -3,3 -13,0 -3,-3" fill="#2563EB" />
-    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF" />
+  <rect x="10" y="192" width="540" height="138" fill="#FFFFFF" stroke="#0B0D12" stroke-width="2" />
+  <rect x="10" y="192" width="540" height="36" fill="#0B0D12" />
+  <rect x="10" y="192" width="10" height="36" fill="#2563EB" />
+  <text x="30" y="215" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="14" font-weight="800" letter-spacing="1.4">FRAME PROGRESS · 当前绘制</text>
+  <text x="532" y="215" text-anchor="end" fill="#93C5FD" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="12.5" font-weight="800">CUT 01 · ANDROID</text>
+  <text x="28" y="260" fill="#0B0D12" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700">MIUIX Liquid Glass &amp; LSPosed</text>
+  <text x="28" y="290" fill="#525B6C" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="13.5" font-weight="700" letter-spacing="1">KEYFRAME SYNC · IN-BETWEENING</text>
+  <text x="474" y="290" text-anchor="end" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="14.5" font-weight="800">86%</text>
+  <rect x="28" y="300" width="446" height="14" fill="#E2E8F0" stroke="#0B0D12" stroke-width="1.3" />
+  <rect x="28" y="300" width="384" height="14" fill="#2563EB" />
+  <g transform="translate(508,306)">
+    <polygon points="0,-14 3.5,-3.5 14,0 3.5,3.5 0,14 -3.5,3.5 -14,0 -3.5,-3.5" fill="#2563EB" />
+    <circle cx="0" cy="0" r="2.8" fill="#FFFFFF" />
   </g>
 
   <!-- Panel C: Keyframe Archive -->
-  <rect x="606" y="10" width="284" height="148" fill="#F8FAFC" stroke="#0B0D12" stroke-width="2" />
-  <rect x="606" y="10" width="284" height="24" fill="#2563EB" />
-  <text x="620" y="26" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.4">KEYFRAME 01 · 隐藏原画库</text>
-  <text x="748" y="84" text-anchor="middle" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="30" font-weight="900" letter-spacing="3">24 FPS</text>
-  <text x="748" y="108" text-anchor="middle" fill="#525B6C" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12">探索仓库与更多原画级模块实验</text>
-  <rect x="678" y="120" width="140" height="22" fill="#2563EB" />
-  <text x="748" y="135" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="10" font-weight="800" letter-spacing="1.2">OPEN ARCHIVE →</text>
+  <rect x="10" y="344" width="540" height="98" fill="#F8FAFC" stroke="#0B0D12" stroke-width="2" />
+  <rect x="10" y="344" width="10" height="98" fill="#2563EB" />
+  <text x="34" y="388" fill="#0B0D12" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="28" font-weight="900" letter-spacing="2">24 FPS</text>
+  <text x="34" y="418" fill="#525B6C" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="500">探索仓库与更多原画级模块实验</text>
+  <rect x="372" y="373" width="158" height="40" fill="#2563EB" />
+  <text x="451" y="398" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-size="13.5" font-weight="800" letter-spacing="1.2">OPEN ARCHIVE →</text>
 </svg>

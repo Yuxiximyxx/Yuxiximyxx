@@ -4,7 +4,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/header-light.svg" />
-  <img alt="慕小乐 banner" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/header-light.svg" width="100%" />
+  <img alt="慕小乐 banner" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/header-light.svg" width="768" />
 </picture>
 
 <br/>
@@ -13,25 +13,25 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/about-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/about-light.svg" />
-  <img alt="Character spec sheet" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/about-light.svg" width="100%" />
+  <img alt="Character spec sheet" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/about-light.svg" width="768" />
 </picture>
 
 <br/>
 
-<!-- CONTACT DUO PANELS (Direct Mail + AI Assistant Mail) -->
+<!-- CONTACT DUO PANELS (Desktop side-by-side at 380px each; mobile portrait auto-stacks at 100%) -->
 <p>
   <a href="mailto:yuxxmyxx@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-direct-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-direct-light.svg" />
-      <img alt="Direct Email yuxxmyxx@gmail.com" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-direct-light.svg" width="49%" />
+      <img alt="Direct Email yuxxmyxx@gmail.com" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-direct-light.svg" width="380" />
     </picture>
   </a>
   <a href="mailto:ilkeyou@muse.ai">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-ai-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-ai-light.svg" />
-      <img alt="AI Assistant Email ilkeyou@muse.ai" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-ai-light.svg" width="49%" />
+      <img alt="AI Assistant Email ilkeyou@muse.ai" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/contact-ai-light.svg" width="380" />
     </picture>
   </a>
 </p>
@@ -59,7 +59,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/works-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/works-light.svg" />
-    <img alt="Selected works index" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/works-light.svg" width="100%" />
+    <img alt="Selected works index" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/works-light.svg" width="768" />
   </picture>
 </a>
 
@@ -71,7 +71,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/stats-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/stats-light.svg" />
-  <img alt="GitHub stats" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/stats-light.svg" width="100%" />
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/stats-light.svg" width="768" />
 </picture>
 
 <br/>
@@ -81,17 +81,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/snake-light.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/snake-light.svg" width="100%" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/snake-light.svg" width="768" />
 </picture>
 
 <br/>
 
-<!-- EASTER EGG TRIPTYCH -->
+<!-- EASTER EGG / EPIGRAPH STACK -->
 <a href="https://github.com/Yuxiximyxx?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/easter-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/easter-light.svg" />
-    <img alt="Genga easter egg triptych" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/easter-light.svg" width="100%" />
+    <img alt="Genga epigraph and status" src="https://raw.githubusercontent.com/Yuxiximyxx/Yuxiximyxx/main/assets/easter-light.svg" width="768" />
   </picture>
 </a>
 

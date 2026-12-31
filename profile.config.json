@@ -33,10 +33,10 @@
     {
       "chapter": "CUT.01",
       "name": "MagicCube（魔方）",
-      "subtitle": "荣耀手机功能合集 · 17 个 LSPosed 模块合一",
-      "desc": "锁屏岛、光栅壁纸、90:10 分屏等 17 项系统增强特性一站整合",
+      "subtitle": "荣耀手机功能合集 · 18 个 LSPosed 模块合一",
+      "desc": "锁屏岛、光栅壁纸、90:10 分屏等 18 项系统增强特性一站整合",
       "tag": "Kotlin / LSPosed",
-      "highlights": ["17 MODULES", "锁屏岛", "光栅壁纸", "90:10 分屏", "HONOR"],
+      "highlights": ["18 MODULES", "锁屏岛", "光栅壁纸", "90:10 分屏", "HONOR"],
       "url": "https://github.com/Yuxiximyxx/MagicCube"
     }
   ],
