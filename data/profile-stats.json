@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "username": "Yuxiximyxx",
-  "updated_at": "2026-12-31T05:09:48Z",
-  "date": "2026-12-31",
+  "updated_at": "2027-01-01T05:33:48Z",
+  "date": "2027-01-01",
   "source": "graphql",
   "stats": {
     "public_repos": 42,
     "followers": 4,
-    "stars": 19,
-    "commits_year": 572,
+    "stars": 20,
+    "commits_year": 584,
     "languages": [
       {
         "name": "Kotlin",
-        "pct": 91
+        "pct": 90
       },
       {
         "name": "Rust",
@@ -27,7 +27,7 @@
         "pct": 1
       },
       {
-        "name": "HTML",
+        "name": "JavaScript",
         "pct": 1
       }
     ]
@@ -42,10 +42,10 @@
     },
     "Marea": {
       "stars": 2,
-      "version": "v1.11.0",
+      "version": "v1.13.7",
       "url": "https://github.com/Yuxiximyxx/Marea",
-      "release_url": "https://github.com/Yuxiximyxx/Marea/releases/tag/v1.11.0",
-      "pushed_at": "2026-12-30T05:28:56Z"
+      "release_url": "https://github.com/Yuxiximyxx/Marea/releases/tag/v1.13.7",
+      "pushed_at": "2026-12-31T14:30:35Z"
     }
   }
 }
